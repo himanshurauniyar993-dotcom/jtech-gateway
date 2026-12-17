@@ -1,0 +1,10 @@
+{
+  // The Worker name must be exactly "gw" so the address becomes gw.<your-subdomain>.workers.dev
+  "name": "gw",
+  "main": "index.js",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": true,
+  "vars": {
+    "UPSTREAM": "https://bdtfxmdrdvfzhmyifdrz.supabase.co/functions/v1/db"
+  }
+}
